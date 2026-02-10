@@ -1,0 +1,43 @@
+# Fichiers Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environnements virtuels
+venv/
+env/
+ENV/
+
+# Fichiers de configuration sensibles
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+logs/
+
+# Base de données locale
+*.db
+*.sqlite
+*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build
+build/
+dist/
+*.spec
+
+# Documentation temporaire
+*.tmp
+*.bak
